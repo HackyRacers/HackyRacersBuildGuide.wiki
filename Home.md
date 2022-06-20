@@ -16,7 +16,7 @@ This repository (will) contain multiple documents containing information about a
 A note about Hacky Racers, many people think that to build a racer you need to have many skills and have access to lots of equipment such as welders, while these can be helpful it is very possible to build a competitive racer with basic tools and off the shelf conponents.
 - General Overview:
     - Rules,
-    - Bill of Materials,
+    - [Bill of Materials,](https://github.com/HackyRacers/HackyRacersBuildGuide/wiki/BOM)
     - Tech Check,
     - Safety Equipment,
     - [Moxie,](https://github.com/HackyRacers/HackyRacersBuildGuide/wiki/Moxie)

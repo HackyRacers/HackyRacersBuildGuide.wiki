@@ -23,7 +23,7 @@ A note about Hacky Racers, many people think that to build a racer you need to h
 
 
 - Powertrain Electrical Systems:
-    - Batteries,
+    -[Batteries,](https://github.com/HackyRacers/HackyRacersBuildGuide/wiki/Batteries)
     - Motors,
     - Motor Controllers, drivers or ESCs,
     - Wiring & Connectors,

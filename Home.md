@@ -19,7 +19,7 @@ A note about Hacky Racers, many people think that to build a racer you need to h
     - Bill of Materials,
     - Tech Check,
     - Safety Equipment,
-    - Moxie,
+    - [Moxie,](https://github.com/HackyRacers/HackyRacersBuildGuide/wiki/Moxie)
 
 
 - Powertrain Electrical Systems:
